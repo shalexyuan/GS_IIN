@@ -1,0 +1,9 @@
+# @package habitat.dataset
+defaults:
+  - /habitat/dataset: dataset_config_schema
+  - _self_
+
+type: InstanceImageNav-v1
+split: val
+data_path: /home/mmvc/robot2/yijie/datasets/hm3d/instance_imagenav_hm3d_v3/{split}/{split}.json.gz
+scenes_dir: /home/mmvc/robot2/yijie/datasets/hm3d/data/scene_datasets/

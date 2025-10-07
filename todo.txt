@@ -1,0 +1,8 @@
+1. self.sem_pred 是CPU预测？速度会慢吧
+2. _get_sem_pred 里面的16是应该要变的吧
+3. config里面 normalize_depth 是True，之后改成load gaussian之后应该改过来False
+4. 记得修改habitat-lab里面的benchmark.py的local_evaluate函数
+5. imagenav里面goal_idx有啥用
+6. local和global h/w有什么区别
+7. 是不是有比LightGlue更厉害的算法
+8. depth sensor的min_depth必须设置成0

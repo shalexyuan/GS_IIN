@@ -1,0 +1,8 @@
+exp_path: /home/mmvc/robot2/yijie/datasets/lab
+out_path: default_dino.json
+data_type: tankstemple
+use_wandb: false
+exp_name: default_dino
+train_with_orientation: true
+use_dino: false
+backbone_type: dino

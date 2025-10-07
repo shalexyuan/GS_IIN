@@ -1,0 +1,7 @@
+exp_path: /home/mmvc/robot/yijie/code/6dgs/output
+out_path: superpoint.json
+data_type: tankstemple
+use_wandb: true
+exp_name: superpoint
+train_with_orientation: false
+backbone_type: superpoint

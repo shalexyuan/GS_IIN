@@ -1,0 +1,7 @@
+exp_path: /home/mmvc/robot/yijie/code/6dgs/output
+out_path: no_ori_input.json
+data_type: tankstemple
+use_wandb: true
+exp_name: no_ori_input
+train_with_orientation: false
+backbone_type: dino

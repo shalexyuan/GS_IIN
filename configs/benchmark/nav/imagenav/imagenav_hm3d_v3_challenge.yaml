@@ -1,0 +1,37 @@
+# @package _global_
+
+defaults:
+  - /habitat: habitat_config_base
+  - /habitat/task: imagenav_v3_challenge
+  - /habitat/simulator/agents@habitat.simulator.agents.main_agent: rgbd_agent
+  - /habitat/dataset/imagenav: hm3d_v3_challenge
+  - _self_
+
+habitat:
+  environment:
+    max_episode_seconds: 1000
+  simulator:
+    action_space_config: velocitycontrol
+    agents:
+      main_agent:
+        sim_sensors:
+          rgb_sensor:
+            width: 512
+            height: 512
+            hfov: 90
+            position: [0, 0.88, 0]
+          depth_sensor:
+            width: 512
+            height: 512
+            hfov: 90
+            min_depth: 0.00
+            max_depth: 10.0
+            normalize_depth: False
+            position: [0, 0.88, 0]
+        height: 0.88
+        radius: 0.10
+        # max_climb: 0.1
+        # cell_height: 0.05
+    habitat_sim_v0:
+      gpu_device_id: 0
+      allow_sliding: True

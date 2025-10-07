@@ -1,0 +1,8 @@
+Secret:		a8fd6f4fc2bbcd640f02af1e1b6e84a1
+ID: 		efc305cc4b38888e
+
+python -m habitat_sim.utils.datasets_download --username efc305cc4b38888e --password a8fd6f4fc2bbcd640f02af1e1b6e84a1 --uids hm3d_minival_v0.2
+python -m habitat_sim.utils.datasets_download --username efc305cc4b38888e --password a8fd6f4fc2bbcd640f02af1e1b6e84a1 --uids hm3d_val_v0.2
+python -m habitat_sim.utils.datasets_download --username efc305cc4b38888e --password a8fd6f4fc2bbcd640f02af1e1b6e84a1 --uids hm3d_train_v0.2
+
+# download instance_imagenav_hm3d_v3.zip from https://github.com/facebookresearch/habitat-lab/blob/main/DATASETS.md

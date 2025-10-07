@@ -1,0 +1,17 @@
+.DS_Store
+data
+__pycache__
+*.pth
+habitat-sim
+habitat-lab-dep
+3rdrepos/6dgs
+3rdrepos/MAGiC-SLAM
+3rdrepos/imagenav
+3rdrepos/ludvig
+gs_collect_data
+LightGlue
+logs
+6dgs_logs
+build
+*.tar.gz
+wandb
